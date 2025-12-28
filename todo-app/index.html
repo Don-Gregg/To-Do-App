@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Todo App | Vanilla JavaScript</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="app">
+    <h1 class="title">To-Do App</h1>
+    <p class="subtitle">Stay productive</p>
+  
+    <div class="todo-input">
+      <input type="text" id="taskInput" placeholder="Add a task..." />
+      <button id="addTaskBtn">Add</button>
+    </div>
+  
+    <div class="filters">
+      <button onclick="renderTasks('all')">All</button>
+      <button onclick="renderTasks('active')">Active</button>
+      <button onclick="renderTasks('completed')">Completed</button>
+    </div>
+  
+    <div id="taskList" class="task-list"></div>
+  </div>
+  
+    
+
+    <!-- Task List -->
+    <ul class="task-list" id="taskList">
+      <!-- Tasks will be injected here with JavaScript -->
+    </ul>
+  </main>
+
+  <!-- JS -->
+  <script src="script.js"></script> 
+</body>
+</html>
